@@ -1,0 +1,11 @@
+# .mailmap - Git author name/email mapping for privacy
+# This file maps commit authors to anonymized identities
+# Format: Proper Name <proper@email.xx> Commit Name <commit@email.xx>
+
+# Map full name to GitHub username for privacy
+Harveker <60414723+Harveker@users.noreply.github.com> Franco Endrigo Rossato Karpinski <60414723+Harveker@users.noreply.github.com>
+
+# Instructions for contributors:
+# Configure git to use your GitHub no-reply email to maintain privacy:
+#   git config user.name "YourGitHubUsername"
+#   git config user.email "your-id+username@users.noreply.github.com"

@@ -1,4 +1,14 @@
 #pragma once
+// ====================================================================================
+// SECURITY NOTE: This file contains hardware configuration only.
+// DO NOT add any sensitive information such as:
+// - WiFi credentials, API keys, passwords, or tokens
+// - Personal information (names, addresses, emails, phone numbers)
+// - Device serial numbers or unique identifiers
+// For sensitive configuration, use environment variables or a separate config file
+// that is excluded from version control (see .gitignore and .env.example)
+// ====================================================================================
+
 //macro de debug, comente para sumir com o debug
 #define DEBUG
 //macro de debug para os valores dos sensores, comente para sumir com o debug
