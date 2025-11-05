@@ -193,6 +193,19 @@ void lerSensores(int tamanho) {
 3. Commit your changes  
 4. Push and open a Pull Request  
 
+**Security & Privacy**: Please read our [Security Policy](SECURITY.md) and [Cybersecurity Best Practices](CYBERSECURITY.md) before contributing to protect your privacy and maintain secure code.
+
+---
+
+## 🔒 Security
+
+This project follows security best practices to protect contributor privacy and maintain code security. 
+
+- 📋 [Security Policy](SECURITY.md) - Vulnerability reporting and security guidelines
+- 🛡️ [Cybersecurity Documentation](CYBERSECURITY.md) - Comprehensive security measures and best practices
+- 🔐 Privacy protection via `.mailmap` for git history anonymization
+- ✅ Enhanced `.gitignore` to prevent accidental exposure of sensitive files  
+
 ---
 
 ## 🪪 License
